@@ -1,0 +1,8 @@
+streamlit
+pandas
+numpy
+pyarrow
+polars
+duckdb
+dask[dataframe]
+matplotlib
